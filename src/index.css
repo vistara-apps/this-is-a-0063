@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(240, 15%, 18%);
+  }
+  
+  body {
+    background-color: hsl(240, 20%, 8%);
+    color: hsl(0, 0%, 98%);
+  }
+}
+
+@layer components {
+  .glass-effect {
+    background: hsla(240, 15%, 18%, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid hsla(240, 15%, 30%, 0.3);
+  }
+  
+  .gradient-bg {
+    background: linear-gradient(135deg, hsl(270, 95%, 65%) 0%, hsl(330, 100%, 60%) 100%);
+  }
+  
+  .waveform-bar {
+    background: hsl(270, 95%, 75%);
+    border-radius: 2px;
+    transition: all 0.15s ease;
+  }
+  
+  .waveform-bar.active {
+    background: hsl(270, 95%, 85%);
+    box-shadow: 0 0 8px hsla(270, 95%, 75%, 0.6);
+  }
+}
